@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "a-new-dawn"
-version = "0.1.6"
+version = "0.1.7"
 description = "STAR WARS: A NEW DAWN - a choice-driven espionage CLI RPG set in the Galactic Empire"
 requires-python = ">=3.11"
 authors = [
